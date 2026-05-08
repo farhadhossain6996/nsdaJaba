@@ -1,0 +1,11 @@
+form {
+    margin: 60px;
+}
+
+
+#clock{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: larger;
+    width: 50px;
+    background: thistle;
+}
